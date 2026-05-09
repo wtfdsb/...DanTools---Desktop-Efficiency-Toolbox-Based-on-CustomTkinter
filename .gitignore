@@ -1,0 +1,11 @@
+__pycache__/
+build/
+dist/
+*.spec
+*.pyc
+
+# Local runtime data
+已办工作日志.txt
+
+# Packaged binaries
+*.exe
